@@ -1,0 +1,14 @@
+/* root variables */
+
+
+
+:root{
+    --main-background: rgb(113, 171, 225);
+
+}
+
+
+button {
+    font-size: 1.5 rem;
+}
+
