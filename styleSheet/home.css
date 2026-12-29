@@ -3,12 +3,55 @@
 
 
 :root{
-    --main-background: rgb(113, 171, 225);
-
+    background: rgb(113, 171, 225);
+    display: flex;
+    flex-direction: column;
+    padding: 0px, 48px;
 }
 
 
 button {
-    font-size: 1.5 rem;
+    font-size: 1.5 rem; /* so what ever the root is*/
 }
 
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 4rem;
+    border: 0.1rem solid black ;
+    padding: 2rem, 2rem;
+}
+
+/* i was just thinking, what is rem in css? So it is supposedly short for root em which is a relative length unit equal to the font size of the root element (<html) */ 
+
+/* so like a font size of 2rem gives you 32px on a 16px root */
+
+
+.home-container{
+    display: flex;
+    align-items: center;
+    justify-content: baseline;
+
+}
+
+.birthday-exterior-container{
+    border: 0.1rem solid black ;
+    padding: 2rem, 2rem;
+    height:auto;
+
+
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 4rem;
+    border: 0.1rem solid black ;
+    padding: 2rem, 2rem;  
+    text-align: center;
+    bottom: 0;
+    position: fixed;
+}
